@@ -1,3 +1,5 @@
+> ⚠️ This repository is archived and no longer maintained or buildable. It was intended for development and demo use only.
+
 <p align="center">
   <a href="https://www.mov.ai/flow/"><img src="/docs/media/movai-flow-logo.jpg" alt="An IDE that introduces visualization and structure to ROS"></a>
 </p>
